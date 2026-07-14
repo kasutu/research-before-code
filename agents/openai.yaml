@@ -1,0 +1,13 @@
+interface:
+  display_name: Research Before Code
+  short_description: Investigate existing solutions before implementation
+  default_prompt: Use -before-code to research existing libraries, services, patterns,
+    and repository capabilities before writing code; recommend reuse, adoption, or
+    a justified build.
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
